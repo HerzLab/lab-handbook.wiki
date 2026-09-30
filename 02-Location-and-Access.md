@@ -110,10 +110,9 @@ Electrophysiological Studies of Memory in Neurosurgical Patients.
 
 To use the HPC, you must first request access through Jefferson's Information Systems & Technology (IS&T) portal:
 
-📩 Submit a request [here][1]
-    
-    (the one named "Add/Remove User Access to HPC").
+Please use this link to gain access to the Turing HPC https://jefferson.identitynow.com/ui/d/request-center/requesting-for
 
+Instructions can be found [here](https://tjuv.sharepoint.com/sites/ScientificComputing/SitePages/Create-a-Turing-HPC-Account.aspx?csf=1&web=1&e=Sccbfc&xsdata=MDV8MDJ8U3BlbmNlci5EaW1vbkBzdHVkZW50cy5qZWZmZXJzb24uZWR1fGYzZDhkZjk1YTA5MjQ3YWRhZTc2MDhkZjFlNjVlMTU5fGVkNGNmOTc2OWI5MjQwMTBhMGI3YTcyMjJiYTZjZGVmfDB8MHw2MzkyNjMwOTUwODM1MzAxODl8VW5rbm93bnxUV0ZwYkdac2IzZDhleUpGYlhCMGVVMWhjR2tpT25SeWRXVXNJbFlpT2lJd0xqQXVNREF3TUNJc0lsQWlPaUpYYVc0ek1pSXNJa0ZPSWpvaVRXRnBiQ0lzSWxkVUlqb3lmUT09fDB8fHw%3d&sdata=bkxhU01jMUdjZlcrM1VDU25hZDQveUFCbU5nWnpvaXR0L3gycnFxWG1Odz0%3d&SafelinksUrl=https%3a%2f%2ftjuv.sharepoint.com%2fsites%2fScientificComputing%2fSitePages%2fCreate-a-Turing-HPC-Account.aspx)
 In the request, be sure to specify access to the following shared directory:
     
 
