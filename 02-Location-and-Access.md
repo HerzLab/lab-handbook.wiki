@@ -94,38 +94,130 @@ Otherwise, if you are connected to a Jefferson WIFI (i.e., working from campus):
 
     6. Select Finish.
 
-### HPC - High Performance Cluster ### 
-Our lab also use a high Performance cluster (HPC) - a system of interconnected computers, or nodes, that work together to enable us to run data analyses that would be too time-consuming for a single computer.
-   
-Access is managed through a set of user groups:
+<html><head></head><body><h3><span>HPC – High Performance Cluster</span></h3><p><span>Our lab uses Jefferson's </span><strong><span>Turing High Performance Computing (HPC) cluster</span></strong><span>, a system of interconnected computers (nodes) that allows us to run computationally intensive data analyses that would be too time-consuming for a single computer.</span></p><p><span>To work with our lab's data and scripts on Turing, you need:</span></p><ol start="1"><li><p><span>An active Turing HPC account.</span></p></li><li><p><span>Membership in the appropriate Herz Lab access groups.</span></p></li></ol><h4><span>1. Request a Turing HPC Account</span></h4><p><span>If you do not already have a Turing account, submit a request through Jefferson's IS&amp;T portal:</span></p><p><a href="https://jefferson.identitynow.com/ui/d/request-center/requesting-for"><strong><span>Request a Turing HPC Account</span></strong></a></p><p><span>For detailed instructions, see:</span></p><p><a href="https://tjuv.sharepoint.com/sites/ScientificComputing/SitePages/Create-a-Turing-HPC-Account.aspx"><span>Create a Turing HPC Account – Jefferson Scientific Computing</span></a></p><p><strong><span>Important:</span></strong><span> Creating a Turing account does not automatically grant access to the Herz Lab's shared folders. You must also be added to the appropriate lab access groups using the separate process below.</span></p><h4><span>2. Request Access to Herz Lab Groups</span></h4><p><span>Access to our shared directories and research data is managed through HPC groups.</span></p><p><span>Our lab currently uses the following groups:</span></p>
+Group Name | Purpose
+-- | --
+hpc-nxh177-herzlab-rw | General Herz Lab shared directory access. All lab members should be added to this group.
+hpc-nxh177-herzlabadmin-rw | Administrative and lab-wide software directories. Restricted to authorized members who manage shared software and resources.
+hpc-nxh177-herzlabesmnp-rw | Data associated with IRB #2023-2484: Electrophysiological Studies of Memory in Neurosurgical Patients.
+hpc-nxh177-herzlabmemes-rw | Data associated with the MEMES protocol transferred from Penn to Jefferson.
+hpc-nxh177-herz-rw | Additional Herz Lab group. Confirm with the PI whether access is needed.
 
-* **HERZ_LAB** gives you access to the herz-lab folder *(all members should be added to this group)*
-* **HERZ_ADMIN** gives you write access to the lab wide software, like conda. *(Only programmers should have write access to this group)*
-* **HERZ_IRB_<protocol>** gives you read and write access to that protocol's raw data.
-    * **HERZ_IRB_ESMNP** stands for IRB# 2023-2484: 
-Electrophysiological Studies of Memory in Neurosurgical Patients. 
-    * **HERZ_IRB_MEMES** stands for the Penn protocol that has been transferred to Jefferson. 
+<p><strong><span>How to request group access:</span></strong></p><p><span>The </span><strong><span>Principal Investigator (PI)</span></strong><span> must submit the request to add or remove users from an existing Turing Lab Link Storage group.</span></p><p><a href="https://jefferson.service-now.com/esc?id=sc_cat_item&amp;sys_id=fb7ea13b1b340354ba3d11b7b04bcb6e&amp;table=sc_cat_item&amp;searchTerm=turing"><span>Add or Remove Users from an Existing Turing Lab Link Storage Group – Jefferson ServiceNow</span></a></p><p><span>If you are a new lab member:</span></p><ol start="1"><li><p><span>Request your Turing HPC account first.</span></p></li><li><p><span>Inform the PI which access groups you need based on your research responsibilities.</span></p></li><li><p><span>The PI will submit the group membership request using the ServiceNow form above.</span></p></li><li><p><span>Once access is approved and provisioned, log in to Turing and verify your permissions.</span></p></li></ol><p><strong><span>Note for students:</span></strong><span> We previously encountered an issue in which student requests were routed to HR for manager approval, delaying access. Jefferson Scientific Computing has been working to resolve this. If a request remains pending, contact the PI or Scientific Computing support to check the approval status.</span></p><p><span>For additional HPC forms and resources, visit:</span></p><p><a href="https://tjuv.sharepoint.com/sites/ScientificComputing/SitePages/Important-Links.aspx"><span>Jefferson Scientific Computing – Important Links</span></a></p><h4><span>3. Verify Your Group Membership</span></h4><p><span>After your access request has been approved, log in to Turing and check your assigned groups.</span></p><p><span>To view all groups associated with your account:</span></p><pre><code><span>id</span></code></pre><p><span>To view the group membership list recorded for a specific group:</span></p><pre><code><span>getent group hpc-nxh177-herzlab-rw</span></code></pre><p><span>You can replace the group name with any of the groups listed above.</span></p><p><strong><span>Note:</span></strong><span> </span><code><span>id</span></code><span> is the preferred way to confirm your own effective group membership. </span><code><span>getent group</span></code><span> may not display every member when group membership is managed through nested or centralized directory services.</span></p><h4><span>4. Access the Herz Lab Shared Directory</span></h4><p><span>Our lab's shared directory on Turing is:</span></p><pre><code><span>/groups/nxh177-lab-herzlab/</span></code></pre><p><span>To navigate to it:</span></p><pre><code><span>cd /groups/nxh177-lab-herzlab/</span></code></pre><p><span>To list the files and folders with their ownership and permissions:</span></p><pre><code><span>ls -l</span></code></pre><p><span>If you receive a </span><code><span>Permission denied</span></code><span> error, check whether you belong to the required group using </span><code><span>id</span></code><span>. If the necessary group is missing, contact the PI to request access.</span></p><p><span>If your group membership is correct but access is still denied, contact Scientific Computing support to investigate the file or directory permissions.</span></p><h4><span>5. File Ownership and Group Permissions</span></h4><p><span>Files and directories on Turing have an owner, an assigned group, and associated access permissions.</span></p><p><span>Most shared files within our lab directory should be assigned to the appropriate Herz Lab group rather than an unrelated user's group.</span></p><p><span>For example:</span></p><pre><code><span>-rwxrwx--- 1 nxh177 hpc-nxh177-herzlab-rw example.py</span></code></pre><p><span>In this example:</span></p><ul><li><p><code><span>nxh177</span></code><span> is the file owner.</span></p></li><li><p><code><span>hpc-nxh177-herzlab-rw</span></code><span> is the assigned group.</span></p></li><li><p><code><span>rwxrwx---</span></code><span> means the owner and group have read, write, and execute permissions, while others have no access.</span></p></li></ul><p><strong><span>Changing file group ownership</span></strong></p><p><span>The PI or an authorized file owner can change the group assigned to a file:</span></p><pre><code><span>chgrp hpc-nxh177-herzlab-rw filename</span></code></pre><p><span>To change the group for an entire directory and its contents:</span></p><pre><code><span>chgrp -R hpc-nxh177-herzlab-rw folder-name</span></code></pre><p><span>Alternatively:</span></p><pre><code><span>chown -R :hpc-nxh177-herzlab-rw folder-name</span></code></pre><p><strong><span>Important:</span></strong></p><ul><li><p><span>Only run these commands if you have the necessary permissions.</span></p></li><li><p><span>Use </span><code><span>-R</span></code><span> carefully because it modifies the entire directory tree.</span></p></li><li><p><span>Assign restricted research data to its appropriate IRB-specific group, not the general lab group.</span></p></li><li><p><span>Changing a file's group does not automatically modify its read/write permissions or grant access to users.</span></p></li><li><p><span>Contact the PI or Scientific Computing support if ownership or permissions need to be corrected across large shared directories.</span></p></li></ul><h4><span>6. Additional Resources</span></h4><p><span>Once you have access to Turing, refer to the </span><strong><span>Oceanus chapter</span></strong><span> of this handbook for additional guidance on working with lab data, scripts, and HPC workflows.</span></p></body></html>### HPC – High Performance Cluster
 
+Our lab uses Jefferson's **Turing High Performance Computing (HPC) cluster**, a system of interconnected computers (nodes) that allows us to run computationally intensive data analyses that would be too time-consuming for a single computer.
 
+To work with our lab's data and scripts on Turing, you need:
 
-To use the HPC, you must first request access through Jefferson's Information Systems & Technology (IS&T) portal:
+1. An active Turing HPC account.
+2. Membership in the appropriate Herz Lab access groups.
 
-Please use this link to gain access to the Turing HPC https://jefferson.identitynow.com/ui/d/request-center/requesting-for
+#### 1. Request a Turing HPC Account
 
-Instructions can be found [here](https://tjuv.sharepoint.com/sites/ScientificComputing/SitePages/Create-a-Turing-HPC-Account.aspx?csf=1&web=1&e=Sccbfc&xsdata=MDV8MDJ8U3BlbmNlci5EaW1vbkBzdHVkZW50cy5qZWZmZXJzb24uZWR1fGYzZDhkZjk1YTA5MjQ3YWRhZTc2MDhkZjFlNjVlMTU5fGVkNGNmOTc2OWI5MjQwMTBhMGI3YTcyMjJiYTZjZGVmfDB8MHw2MzkyNjMwOTUwODM1MzAxODl8VW5rbm93bnxUV0ZwYkdac2IzZDhleUpGYlhCMGVVMWhjR2tpT25SeWRXVXNJbFlpT2lJd0xqQXVNREF3TUNJc0lsQWlPaUpYYVc0ek1pSXNJa0ZPSWpvaVRXRnBiQ0lzSWxkVUlqb3lmUT09fDB8fHw%3d&sdata=bkxhU01jMUdjZlcrM1VDU25hZDQveUFCbU5nWnpvaXR0L3gycnFxWG1Odz0%3d&SafelinksUrl=https%3a%2f%2ftjuv.sharepoint.com%2fsites%2fScientificComputing%2fSitePages%2fCreate-a-Turing-HPC-Account.aspx)
-In the request, be sure to specify access to the following shared directory:
-    
+If you do not already have a Turing account, submit a request through Jefferson's IS&T portal:
 
-> /oceanus/collab/herz-lab
+**[[Request a Turing HPC Account](https://jefferson.identitynow.com/ui/d/request-center/requesting-for)](https://jefferson.identitynow.com/ui/d/request-center/requesting-for)**
 
-   
-You should also **specify access to the group** you need to be added to:
+For detailed instructions, see:
 
-    
+[[Create a Turing HPC Account – Jefferson Scientific Computing](https://tjuv.sharepoint.com/sites/ScientificComputing/SitePages/Create-a-Turing-HPC-Account.aspx)](https://tjuv.sharepoint.com/sites/ScientificComputing/SitePages/Create-a-Turing-HPC-Account.aspx)
 
-> e.g., the HERZ_LAB and HERZ_IRB_ESMNP group.
+**Important:** Creating a Turing account does not automatically grant access to the Herz Lab's shared folders. You must also be added to the appropriate lab access groups using the separate process below.
 
-Once your access is approved, you can follow the guidelines in the Oceanus chapter of this handbook for working with our lab's data and scripts on the cluster.
+#### 2. Request Access to Herz Lab Groups
+
+Access to our shared directories and research data is managed through HPC groups.
+
+Our lab currently uses the following groups:
+
+| Group Name | Purpose |
+|---|---|
+| `hpc-nxh177-herzlab-rw` | General Herz Lab shared directory access. All lab members should be added to this group. |
+| `hpc-nxh177-herzlabadmin-rw` | Administrative and lab-wide software directories. Restricted to authorized members who manage shared software and resources. |
+| `hpc-nxh177-herzlabesmnp-rw` | Data associated with IRB #2023-2484: *Electrophysiological Studies of Memory in Neurosurgical Patients*. |
+| `hpc-nxh177-herzlabmemes-rw` | Data associated with the MEMES protocol transferred from Penn to Jefferson. |
+| `hpc-nxh177-herz-rw` | Additional Herz Lab group. Confirm with the PI whether access is needed. |
+
+**How to request group access:**
+
+The **Principal Investigator (PI)** must submit the request to add or remove users from an existing Turing Lab Link Storage group.
+
+[[Add or Remove Users from an Existing Turing Lab Link Storage Group – Jefferson ServiceNow](https://jefferson.service-now.com/esc?id=sc_cat_item&sys_id=fb7ea13b1b340354ba3d11b7b04bcb6e&table=sc_cat_item&searchTerm=turing)](https://jefferson.service-now.com/esc?id=sc_cat_item&sys_id=fb7ea13b1b340354ba3d11b7b04bcb6e&table=sc_cat_item&searchTerm=turing)
+
+If you are a new lab member:
+
+1. Request your Turing HPC account first.
+2. Inform the PI which access groups you need based on your research responsibilities.
+3. The PI will submit the group membership request using the ServiceNow form above.
+4. Once access is approved and provisioned, log in to Turing and verify your permissions.
+
+**Note for students:** We previously encountered an issue in which student requests were routed to HR for manager approval, delaying access. Jefferson Scientific Computing has been working to resolve this. If a request remains pending, contact the PI or Scientific Computing support to check the approval status.
+
+For additional HPC forms and resources, visit:
+
+[[Jefferson Scientific Computing – Important Links](https://tjuv.sharepoint.com/sites/ScientificComputing/SitePages/Important-Links.aspx)](https://tjuv.sharepoint.com/sites/ScientificComputing/SitePages/Important-Links.aspx)
+
+#### 3. Verify Your Group Membership
+
+After your access request has been approved, log in to Turing and check your assigned groups.
+
+To view all groups associated with your account:
+
+```bash
+id
+```
+
+To view the group membership list recorded for a specific group:
+
+```bash
+getent group hpc-nxh177-herzlab-rw
+```
+
+You can replace the group name with any of the groups listed above.
+
+**Note:** `id` is the preferred way to confirm your own effective group membership. `getent group` may not display every member when group membership is managed through nested or centralized directory services.
+
+#### 4. Access the Herz Lab Shared Directory
+
+Our lab's shared directory on Turing is:
+
+```bash
+/groups/nxh177-lab-herzlab/
+```
+
+To navigate to it:
+
+```bash
+cd /groups/nxh177-lab-herzlab/
+```
+
+To list the files and folders with their ownership and permissions:
+
+```bash
+ls -l
+```
+
+If you receive a `Permission denied` error, check whether you belong to the required group using `id`. If the necessary group is missing, contact the PI to request access.
+
+If your group membership is correct but access is still denied, contact Scientific Computing support to investigate the file or directory permissions.
+
+#### 5. File Ownership and Group Permissions
+
+Files and directories on Turing have an owner, an assigned group, and associated access permissions.
+
+Most shared files within our lab directory should be assigned to the appropriate Herz Lab group rather than an unrelated user's group.
+
+For example:
+
+```bash
+-rwxrwx--- 1 nxh177 hpc-nxh177-herzlab-rw example.py
+```
+
+In this example:
+
+- `nxh177` is the file owner.
+- `hpc-nxh177-herzlab-rw` is the assigned group.
+- `rwxrwx---` means the owner and group have read, write, and execute permissions, while others have no access.
 
 
 ### Nihon Kohden (NK) Neuroworkbench for Clinical EEG
