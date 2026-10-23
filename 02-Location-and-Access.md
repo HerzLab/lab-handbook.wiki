@@ -62,13 +62,103 @@ Please proceed with the following steps to add an additional user on your Mac.
 - Finally, you should see the following popup/loading bar. Once it is finished your Mac will automatically reboot and you’ll be able to sign in now using your campus key and password, or by clicking on your account.
 
 
+## IRB – Institutional Review Board
+
+### Being Added to the IRB
+
+All lab members involved in human subjects research must complete the required training and documentation before beginning research activities. This includes personnel involved in patient recruitment, informed consent, data collection, patient data entry, and data analysis, as applicable.
+
+To be added to the lab's IRB protocols, please complete the following steps.
+
+### Step 1: Conflict of Interest (COI) Disclosure
+
+**We strongly recommend starting this step first, as obtaining access to the COI disclosure system may take up to one week. You can complete CITI training while waiting for access.**
+
+Jefferson requires employees and affiliates to disclose potential conflicts of interest related to their research and professional responsibilities.
+
+**Instructions:**
+
+1. Visit the [ONE Jefferson – Conflict of Interest](https://one.jefferson.edu/sites/employee-resources/compliance/SitePageModern/231905/compliance-conflict-of-interest) page.
+2. If you do not have access to the COI disclosure system, email **[JeffersonCOI@jefferson.edu](mailto:JeffersonCOI@jefferson.edu)** to request access.
+3. Once access is granted, log in and complete your COI disclosure.
+4. Save your completed COI disclosure form or confirmation.
+5. Send the documentation to **Shiqi Qiu** for lab records.
+
+**Important Notes:**
+- COI disclosures must be completed **annually**.
+- Update your disclosure whenever relevant activities, financial interests, or relationships change.
+- A disclosure is required even if you have no conflicts of interest to report.
+
+### Step 2: CITI Training
+
+All investigators and key personnel must complete CITI training appropriate to their area of research.
+
+For lab members involved in biomedical research, the required courses are:
+
+1. **Biomedical Research – Basic Course**
+2. **Good Clinical Practice (GCP)**
+
+**Instructions:**
+
+1. Go to the [CITI Program](https://about.citiprogram.org/).
+2. Register or log in and affiliate your account with Thomas Jefferson University.
+3. Complete the required Biomedical Research and GCP courses.
+4. Download your completion certificates.
+5. Send both certificates to **Shiqi Qiu** for lab records.
+
+For detailed instructions, see [CITI Registration Instructions for Jefferson Employees, Students, and Volunteers (DOCX)](https://research.jefferson.edu/content/dam/academic/research/human-research/training-and-coi/2Citi_Registration_Instructions_for_Jefferson.docx).
+
+**Important Notes:**
+- CITI refresher training is required **every three years**.
+- Your CITI account email address must match the email address associated with your iRIS account so that training records transfer automatically.
+- If you completed CITI training at another institution, confirm that it meets Jefferson's requirements.
+
+### Step 3: iRIS Access
+
+iRIS is Jefferson's electronic IRB submission and management system.
+
+**Jefferson employees, students, and volunteers with a Campus Key can access iRIS directly. A separate ServiceNow access request or mandatory iRIS training is no longer required.**
+
+**Instructions:**
+
+1. Go to [https://jefferson.imedris.net](https://jefferson.imedris.net).
+2. Log in using your Jefferson Campus Key and password.
+3. Your iRIS account will be created automatically upon successful login.
+4. Your account may initially be assigned to **"Jefferson Research."** JOHRP staff will update it to your actual department.
+
+**Important Notes:**
+- The temporary department assignment will not delay IRB processing.
+- Do not submit a ServiceNow request solely to update your department.
+- The [iRIS Orientation](https://share.articulate.com/E-oFOGQM7FMobF_qI_WFG) is optional but strongly recommended for new users.
+
+**Additional Resources:**
+- [Jefferson Office of Human Research Protection](https://research.jefferson.edu/clinical/personnel/human-research.html)
+- [iRIS Workflows](https://research.jefferson.edu/clinical/personnel/human-research/iris-access-resources/iris-workflows.html)
+- [iRIS Help Desk Sessions](https://research.jefferson.edu/clinical/personnel/human-research/getting-started-with-irb.html)
+- [ServiceNow – iRIS Support](https://jefferson.service-now.com/esc?id=sc_cat_item&sys_id=ea7a11881bff01d05b25db91dd4bcbc6)
+
+### Step 4: Submit Documents for Lab Records
+
+After completing the required training and disclosure procedures, please send the following documents to **Shiqi Qiu**:
+
+- [ ] CITI Biomedical Research certificate
+- [ ] CITI GCP certificate
+- [ ] Completed COI disclosure form or confirmation
+- [ ] Confirmation that you can log in to iRIS
+
+Shiqi will maintain the lab's training records and coordinate the steps required to add personnel to the appropriate IRB protocol(s).
+
+**You must not begin human subjects research activities until your required training is completed and you have been approved or otherwise authorized to work under the applicable IRB protocol.**
+
+---
+
+
 
 ## Lab Remote Servers
 
 ### Shared Drive
-Our lab uses a secured server (shared drive) to store data and other documents that contains PHI. You will need to request access to our lab server through IS&T. You can access the server remotely only if you also file a request for a VPN through IS&T (https://jefferson.service-now.com/esc?id=sc_cat_item&sys_id=1c13bb201b95b95063a6ed7b2f4bcb90&table=sc_cat_item&searchTerm=Horizon%20VDI).
-
-Otherwise, if you are connected to a Jefferson WIFI (i.e., working from campus):
+Our lab uses a secured server (shared drive) to store data and other documents that contains PHI. You will need to request access to our lab server through IS&T.  (https://jefferson.service-now.com/esc?id=sc_cat_item&sys_id=ae0b3ea2dbbcd70081a4b3d0ef9619d0).
+If you are connected to a Jefferson WIFI (i.e., working from campus):
 
 #### For Mac:
 
@@ -366,56 +456,7 @@ Contact person:
 
 interfolio@jefferson.edu / Ryan Halfpenny
 
-## IRB
 
-### Being Added to the IRB
-#### Necessary Documents
-Human Subjects Protection training through CITI is required of **all lab members who are: written on our IRB protocol, are involved in data collection, entering patients data, or are involved in data analysis.**
-
-Jessica Rinaldi can help you decide which trainings are needed according to your responsibilities at the lab. 
-**You can not start working until you have your required trainings completed and the certificates shared with the lab!**
-
-Please send all completed certificates and requested documents to Noa Herz and Jessica Rinaldi:
-<br>*[INSTRUCTIONS OF WHICH DOCUMENTS AND FILES MUST BE SENT TO JESSICA ARE FOUND IN THIS FOLDER][3]* 
-
-#### What iRIS Training is Necessary? If at all?
-*[LINK THAT EXPLAINS WHAT iRIS TRAINING IS NECESSARY (IF ANY) TO BE ADDED TO OUR IRB, DEPENDING ON PERSONNEL TYPE.][4]*
-
-### iRIS Access/Training
-
-After attaining and sending the required certificates/files, you will need access to iRIS, the Jefferson electronic IRB submission system. Please complete training per the attached instructions: https://research.jefferson.edu/clinical/personnel/human-research/iris-access-resources.html
-
-#### Assign yourself the iRIS learning module in “My Learning” (instructions in link above).
-
-- Login to ONE Digital Workplace.
-
-- Click on My Learning.
-
-- Click View My Learning.
-
-- Under Find Learning, search iRIS e-IRB Training
-
-- Important: In order to have full access to iRIS you must complete the course AND the survey. Once you complete the course, the survey will be in your overdue section.
-
-- Once you complete both the Training and Survey in MyJeffHub, you will receive access within 24-48 hours.
-
-- Complete the learning module.
-
-- Submit a request for an iRIS account through IS&T.
-
-### Further IRB-related Information
-
-IRB - Review the information on the Office of Human Research website: https://research.jefferson.edu/clinical/personnel/human-research.html about what is required to submit a new study to the IRB. Please note that forms available under IRB Forms & Submission Materials are mostly for reference only and are not the final submission forms, as the application is to be completed in the iRIS electronic IRB system. These forms, however, do help you to gather and organize most of the information you will need for the application, so you may want to use them to prepare.
-
-IRB forms can be found at: https://research.jefferson.edu/clinical/personnel/human-research/irb-forms.html
-
-The department requires Jessica Rinaldi to also be added to the IRB submission as a regulatory coordinator in order to track departmental studies
-
-** Deadlines for IRBs are listed in the lab’s Google calendar (called Jefferson Herz Lab) and on Asana. Renewals should be submitted at least 45 days prior to IRB termination date.
-
-There are several ways to perform tasks in iRIS. There are standard workflows for many of these in: https://research.jefferson.edu/clinical/personnel/human-research/iris-access-resources/iris-workflows.html
-
-Kyle Connor (kyle.conner@jefferson.edu) is a good contact for questions about IRB.
 
 ### JeffTrial
 
