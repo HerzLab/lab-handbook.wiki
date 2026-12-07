@@ -3,76 +3,95 @@
 @[toc](Table of Contents )
 The Lab uses Python to perform the vast majority of data analyses. We are continously working on developing data processing and analyses pipeline. However, some of the data analyses are still done using Rhino, a server owned by UPenn.
 
-## 5.0 Connecting to JupyterLab through the lab's High Performance Computing (HPC)
-To connect to JupyterLab through the lab’s High Performance Computing (HPC) system, follow these detailed steps. This process will allow you to launch a remote Jupyter environment that runs on the HPC while being accessed from your local machine via a browser — ideal for working with large datasets or leveraging the lab's compute power.
 
-### 🧭 Step-by-Step Instructions:
- 0. **Log into the HPC and do your initial setup**
-- Log into the HPC (e.g., using SSH)
+## 5.0 Connecting to JupyterLab through the Lab's High Performance Computing (HPC)
 
-    `ssh <username>@hpc-compute-node10pa.jefferson.edu`
+The lab uses **Turing**, Jefferson's High Performance Computing (HPC) system, to run computationally intensive analyses and process large datasets.
 
-- If you have never used the oceanus before, please run this command:
+Through the Turing HPC Portal, lab members can launch JupyterLab directly from a web browser without manually configuring SSH tunnels.
 
-    `/oceanus/collab/herz-lab/opt/setup_lab_member.sh`
+### 🧭 Step-by-Step Instructions
 
-    - This is needed only upon first usage. You can check if this has already been setup by typing the command `herzlab`
-If you have not set it up yet it will say `"bash: herzlab: command not found"`
-If you have set it up then it will put you into the  "/oceanus/collab/herz-lab" folder and not say anything
-
- 1. **Navigate to Your Working Directory**
-
-    You’ll want to switch to the directory where your work will reside.
-
-    You usually have two main options:
-    
-
-     1. Your personal home directory `cd ~`
-     2. The lab scratch directory `cd $HERZLAB/herz-lab`
-     
-    Note that the scratch directory is used for very temporary things. It will be emptied at different points (but we won't erase files that are less than 1 month old).
-
-2. **Start a JupyterLab Session on the HPC**
- 
-
-    Run the command: `startjupyter`
-
-    This is a wrapper script (or SLURM job) that launches a JupyterLab session on one of the compute nodes. Behind the scenes, it handles the resource allocation, queues a job (if needed), and starts a Jupyter server.
-
-Once it runs successfully, you’ll see a long output like this:
+#### Step 1: Log into Turing via SSH
 
 
-    srun: job 1268741 queued and waiting for resources
-    srun: job 1268741 has been allocated resources
-    Starting Jupyter Lab
-    ssh -L 8000:localhost:8000 nxh177@hpc-compute-node16pa.jefferson.edu
-    [I 2025-07-24 13:13:27.961 ServerApp] jupyter_lsp | extension was successfully linked...
-        
-        To access the server, open this file in a browser:
-            file:///oceanus/collab/InternalJeff/users/nxh177/.local/share/jupyter/runtime/jpserver-2234212-open.html
-        Or copy and paste one of these URLs:
-            http://localhost:8000/lab?token=16dd3cc8585f940f17e653b27a9550c5c2507b4248ed1cc4
-            http://127.0.0.1:8000/lab?token=16dd3cc8585f940f17e653b27a9550c5c2507b4248ed1cc4 ...
+> You must either be connected to the Jefferson Wi-Fi network or use Jefferson's Remote Desktop if you are working off-site.
+
+Open a terminal on your local computer (or within Remote Desktop) and run:
 
 
-3. **Create an SSH Tunnel From Your Local Machine**
-Open a second terminal on your local computer (not on the HPC), and copy-paste the first SSH command shown in the output — it will look like:
+```bash
+ssh <your-campus-key>@turing.tjh.tju.edu
+```
 
-    `ssh -L 8000:localhost:8000 nxh177@hpc-compute-node16pa.jefferson.edu`
+Enter your Jefferson credentials when prompted.
 
-    This sets up a secure tunnel between your local machine and the compute node running JupyterLab.
+#### Step 2: Access the Turing HPC Portal
 
-    Leave this terminal window open — it must stay active the entire time you’re using JupyterLab.
+Open the following link in your web browser:
 
+🔗 [Turing HPC Portal](https://turing.tjh.tju.edu)
 
-4. **Open JupyterLab in Your Browser**
-Finally, go back to the terminal where your were running startjupyter, locate the full HTTP URL (starting with http://localhost:8888/?token=...), and copy it.
+Log in using your Jefferson credentials.
 
-    paste it into your web browser’s address bar.
+> [!IMPORTANT]
+> If this is your first time using Turing, please watch the following tutorial video before proceeding.
+>
+> 🎥 [Video Tutorial: How Turing Works](https://tjuv-my.sharepoint.com/:v:/r/personal/nxh177_jefferson_edu/Documents/Dropbox/Jefferson_asst_prof/Admin/VideoTutorials/James_meetings/How%20turing%20works.mp4?d=w6b68e46618ac4cb6a0d21ca65f2f0e57&csf=1&web=1&e=K6LaBn)
 
-    This opens a remote instance of JupyterLab, running on the HPC but accessible as if it were local. 
-    
-You can now use Jupyter to run notebooks, analyze data, or prototype code while harnessing the power and memory of the HPC backend.
+#### Step 3: Launch JupyterLab
+
+1. Navigate to **Interactive Apps** in the top navigation bar.
+2. Under **Servers**, select **Jupyter**.
+3. Configure your session based on your computational needs, including the requested CPU, memory, and session duration, as applicable.
+4. Submit your session request.
+5. Once the requested resources are allocated, connect to your Jupyter session.
+
+#### Step 4: Navigate to the Lab's Working Directory
+
+The lab's shared directory is located at:
+
+```bash
+/groups/nxh177-lab-herzlab/
+```
+
+You can navigate to this directory through the JupyterLab terminal:
+
+```bash
+cd /groups/nxh177-lab-herzlab/
+```
+
+Alternatively, you can work in your personal home directory:
+
+```bash
+cd ~
+```
+
+Please organize your files appropriately and avoid modifying or deleting shared research data without authorization.
+
+#### Step 5: End Your JupyterLab Session
+
+When you finish working:
+
+1. Save your notebooks and any generated outputs.
+2. Return to the Turing HPC Portal.
+3. Navigate to **My Interactive Sessions**.
+4. Terminate your Jupyter session to release computational resources.
+
+> [!TIP]
+> Only request the computational resources you need. Terminate unused sessions so that resources remain available to other HPC users.
+
+### 💻 Other Available Interactive Applications
+
+In addition to JupyterLab, the Turing HPC Portal provides several interactive applications:
+
+| Application | Purpose |
+| --- | --- |
+| Linux Desktop | Access a remote graphical Linux environment |
+| Code Server | Browser-based VS Code environment |
+| Jupyter | Python notebooks, data processing, and analysis |
+| R Studio | R programming and statistical analysis |
+
 
 ## 5.0.1 Troubleshooting
 ### 1. Check permissions and ownership
